@@ -1,13 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Blog da Larissa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="styles.css">
-    <script src="app.js" defer></script>
 </head>
+
 <body>
-    <h1>Olá mundo</h1>
+
+    <!-- Cabeçalho -->
+    <header>
+        <nav class="navbar navbar-expand-lg border-bottom" style="background-color: #fbe9ea;">
+            <span class="navbar-brand fw-bold text-dark">Ali Hazelwood</span>
+            <div class="container-fluid d-flex justify-content-between align-items-center">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex flex-row gap-3">
+                    <li class="nav-item"><a class="nav-link fw-bold text-dark" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold text-dark" href="carreira.html">Carreira</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold text-dark" href="vida-pessoal.html">Vida Pessoal</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold text-dark" href="bibliografia.html">Bibliografia</a></li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="email" placeholder="Digite seu e-mail">
+                    <button class="btn btn-dark" type="submit">Subscribe</button>
+                </form>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Carrossel -->
+    <div id="carouselExampleCaptions" class="carousel slide mb-2" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="ali.jpg" class="d-block w-100 img-fluid" alt="Ali Hazelwood"
+                    style="max-height:500px; object-fit:cover;">
+                <div class="carousel-caption d-block bg-dark bg-opacity-50 rounded p-2">
+                    <h5>Resumo</h5>
+                    <p>Ali Hazelwood é uma escritora de romances italiana e professora de neurociência. Muitos de seus
+                        trabalhos centram-se em mulheres nas áreas STEM e na academia. Seu romance de estreia, <em>A
+                            Hipótese do Amor</em>, foi um best-seller do New York Times.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- livros -->
+    <main class="container py-4">
+        <div class="row justify-content-center g-4">
+            <div class="col-lg-4 col-md-6 d-flex justify-content-center">
+                <div class="card h-100 shadow-sm w-100 bg-white">
+                    <img src="a hipotese.jpg" class="card-img-top" alt="A Hipótese do Amor"
+                        style="height:300px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">A Hipótese do Amor</h5>
+                        <p class="card-text">Um namoro de mentira entre cientistas onde todas as teorias calculadas sobre o
+                            amor são postas à prova.</p>
+                        <a href="detalhes.html" class="btn btn-primary">Ver detalhes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 d-flex justify-content-center">
+                <div class="card h-100 shadow-sm w-100 bg-white">
+                    <img src="a razao.jpg" class="card-img-top" alt="A Razão do Amor"
+                        style="height:300px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">A Razão do Amor</h5>
+                        <p class="card-text">Dois rivais do xadrez frente a frente, pondo em jogo o coração deles.</p>
+                        <a href="detalhes.html" class="btn btn-primary">Ver detalhes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 d-flex justify-content-center">
+                <div class="card h-100 shadow-sm w-100 bg-white">
+                    <img src="amor teori.jpg" class="card-img-top" alt="Amor Teoricamente"
+                        style="height:300px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Amor Teoricamente</h5>
+                        <p class="card-text">Dois físicos rivais colidem em meio a disputas acadêmicas e namoros de mentira.</p>
+                        <a href="detalhes.html" class="btn btn-primary">Ver detalhes</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="text-center py-3" style="background-color: #fbe9ea;">
+        Um espaço dedicado à magia das histórias de Ali Hazelwood.
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="app.js"></script>
 </body>
 </html>
